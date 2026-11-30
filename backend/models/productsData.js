@@ -61,7 +61,7 @@ const products = [
     category: 'Key Chains',
     name: 'Solid Brass & Genuine Leather Luxury Key Chain',
     description: 'Heavy-duty aircraft-grade alloy carabiner with braided genuine leather loop and dual quick-release split rings.',
-    image: 'https://images.unsplash.com/photo-1614036417651-efe5912149d8?auto=format&fit=crop&w=800&q=80',
+    image: '/images/keychain.jpg',
     originalPrice: 499,
     discount: 30, // 30% discount
     gst: 18,       // 18% GST
@@ -100,7 +100,7 @@ const products = [
     category: 'Cricket Bat',
     name: 'English Willow Grade-1 Professional Cricket Bat',
     description: 'Hand-selected premium English willow with massive sweet spot, contoured edges, and multi-piece cane handle.',
-    image: 'https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=800&q=80',
+    image: '/images/cricket-bat.jpg',
     originalPrice: 5999,
     discount: 20, // 20% discount
     gst: 18,       // 18% GST
